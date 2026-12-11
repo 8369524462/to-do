@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do List</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="notebook">
+    <header>
+      <h1>Today’s list</h1>
+      <p id="summary" class="summary">Nothing here yet.</p>
+    </header>
+
+    <form id="task-form" class="task-form" autocomplete="off">
+      <label for="task-input" class="visually-hidden">New task</label>
+      <input id="task-input" type="text" placeholder="What needs doing?" maxlength="120" />
+      <button type="submit" id="add-btn">Add task</button>
+    </form>
+    <p id="error" class="error" role="alert"></p>
+
+    <ul id="task-list" class="task-list"></ul>
+
+    <footer>
+      <button id="clear-done" class="link-btn" type="button">Clear completed</button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
